@@ -1,4 +1,6 @@
-Input scales that appear specifically on the Circle of Fifths, Major or Minor.
+Download musicTheoryHelper.java file and open in your choice of Java IDE
+
+Input scales into console that appear specifically on the Circle of Fifths, Major or Minor.
 
 All types include:
 -Major
